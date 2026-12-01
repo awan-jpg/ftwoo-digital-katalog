@@ -3,22 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FTWOO DIGITAL — Katalog 150 Seri Worksheet Anak</title>
+  <title>FTWOO DIGITAL — Katalog 150 Seri Edukasi & Worksheet Anak</title>
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #f6f8fc;
       --surface: #ffffff;
-      --surface-2: #f1f5f9;
+      --surface-soft: #f1f5f9;
       --text: #0f172a;
       --muted: #64748b;
       --primary: #2563eb;
       --primary-hover: #1d4ed8;
       --primary-soft: #eff6ff;
-      --success: #059669;
-      --success-soft: #ecfdf5;
       --border: #e2e8f0;
       --radius: 14px;
-      --shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
     }
 
     * {
@@ -28,197 +26,61 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
       min-height: 100vh;
     }
 
-    header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 30;
-    }
-
     .container {
-      max-width: 1240px;
+      max-width: 1180px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 24px 16px 56px;
     }
 
-    .topbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      padding: 14px 0;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .brand-badge {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #2563eb, #0ea5e9);
-      color: #fff;
-      font-weight: 800;
-      font-size: 16px;
-      display: grid;
-      place-items: center;
-      letter-spacing: -0.5px;
-    }
-
-    .brand h1 {
-      font-size: 18px;
-      font-weight: 800;
-      letter-spacing: -0.3px;
-    }
-
-    .brand p {
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .header-actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-
-    button, .btn {
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 600;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      padding: 8px 13px;
-      border-radius: 10px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      text-decoration: none;
-      transition: all 0.15s ease;
-    }
-
-    button:hover, .btn:hover {
-      background: var(--surface-2);
-    }
-
-    .btn-primary {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #fff;
-    }
-
-    .btn-primary:hover {
-      background: var(--primary-hover);
-    }
-
-    .btn-success {
-      background: var(--success-soft);
-      border-color: #a7f3d0;
-      color: var(--success);
-    }
-
-    /* Hero Banner */
-    .hero-banner {
-      margin-top: 20px;
-      border-radius: 18px;
-      background: linear-gradient(125deg, #1e3a8a 0%, #2563eb 52%, #0ea5e9 100%);
+    header.hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 55%, #0ea5e9 100%);
       color: #ffffff;
-      padding: 26px 28px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.18);
-      position: relative;
-      overflow: hidden;
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: 0 12px 30px rgba(37, 99, 235, 0.22);
+      margin-bottom: 20px;
     }
 
-    .hero-banner::before {
-      content: "";
-      position: absolute;
-      width: 240px;
-      height: 240px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.08);
-      top: -80px;
-      right: 22%;
-      pointer-events: none;
-    }
-
-    .hero-text {
-      max-width: 620px;
-      position: relative;
-      z-index: 1;
-    }
-
-    .hero-pill {
+    .badge {
       display: inline-block;
       background: rgba(255, 255, 255, 0.18);
       border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
       padding: 4px 12px;
       border-radius: 999px;
-      font-size: 12px;
-      font-weight: 600;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
-    .hero-text h2 {
-      font-size: 24px;
+    header.hero h1 {
+      font-size: clamp(24px, 4vw, 34px);
       font-weight: 800;
-      line-height: 1.25;
+      letter-spacing: -0.02em;
       margin-bottom: 8px;
-      letter-spacing: -0.3px;
     }
 
-    .hero-text p {
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.9);
-      margin-bottom: 14px;
-    }
-
-    .hero-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .hero-badges span {
-      background: rgba(15, 23, 42, 0.22);
-      padding: 5px 11px;
-      border-radius: 8px;
-      font-size: 12px;
-      font-weight: 600;
-    }
-
-    .hero-art {
-      flex-shrink: 0;
-      position: relative;
-      z-index: 1;
-    }
-
-    .hero-art svg {
-      width: 230px;
-      height: auto;
-      display: block;
+    header.hero p {
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 15px;
+      max-width: 720px;
     }
 
     .controls {
-      padding: 18px 0 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -232,649 +94,380 @@
       justify-content: space-between;
     }
 
-    .search-box {
+    .search-wrap {
       position: relative;
-      flex: 1 1 320px;
+      flex: 1 1 280px;
     }
 
-    .search-box input {
+    .search-input {
       width: 100%;
-      padding: 11px 14px 11px 38px;
+      padding: 11px 14px;
       border: 1px solid var(--border);
-      border-radius: 11px;
-      background: var(--surface);
+      border-radius: 10px;
       font-size: 14px;
       color: var(--text);
-      outline: none;
-    }
-
-    .search-box input:focus {
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px var(--primary-soft);
-    }
-
-    .search-icon {
-      position: absolute;
-      left: 12px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--muted);
-      font-size: 15px;
-      pointer-events: none;
-    }
-
-    .view-toggle {
-      display: flex;
-      background: var(--surface-2);
-      padding: 3px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-    }
-
-    .view-toggle button {
-      border: none;
-      background: transparent;
-      padding: 6px 12px;
-      border-radius: 8px;
-      font-size: 12.5px;
-    }
-
-    .view-toggle button.active {
       background: var(--surface);
-      color: var(--primary);
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+
+    .stats {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
     }
 
     .categories {
       display: flex;
+      flex-wrap: wrap;
       gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 4px;
-      scrollbar-width: thin;
     }
 
     .cat-btn {
-      white-space: nowrap;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      padding: 7px 13px;
       border-radius: 999px;
-      padding: 6px 14px;
-      font-size: 12.5px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .cat-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-soft);
     }
 
     .cat-btn.active {
       background: var(--primary);
       border-color: var(--primary);
-      color: #fff;
-    }
-
-    .stats-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      padding: 8px 0 16px;
-      font-size: 13px;
-      color: var(--muted);
+      color: #ffffff;
     }
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
       gap: 16px;
-      padding-bottom: 48px;
-    }
-
-    .list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      padding-bottom: 48px;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 16px;
+      padding: 18px;
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 14px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
 
-    .list .card {
-      flex-direction: row;
-      align-items: center;
-      padding: 13px 16px;
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+      border-color: #cbd5e1;
     }
 
     .card-top {
       display: flex;
-      justify-content: space-between;
       align-items: center;
+      justify-content: space-between;
       gap: 8px;
       margin-bottom: 8px;
     }
 
     .seri-no {
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 700;
       color: var(--primary);
       background: var(--primary-soft);
-      padding: 3px 8px;
-      border-radius: 6px;
+      padding: 3px 9px;
+      border-radius: 999px;
     }
 
     .cat-tag {
       font-size: 11px;
+      font-weight: 600;
       color: var(--muted);
-      background: var(--surface-2);
-      padding: 3px 8px;
-      border-radius: 6px;
+      background: var(--surface-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+      text-align: right;
     }
 
     .card-title {
       font-size: 15px;
       font-weight: 700;
       color: var(--text);
-      margin-bottom: 4px;
+      word-break: break-word;
     }
 
-    .link-status {
-      font-size: 12px;
-      color: var(--muted);
-      word-break: break-all;
-    }
-
-    .link-status.has-link {
-      color: var(--success);
-      font-weight: 500;
-    }
-
-    .card-footer {
+    .card-actions {
       display: flex;
       gap: 8px;
       align-items: center;
     }
 
-    .list .card-footer {
-      flex-shrink: 0;
-    }
-
-    .card-footer .btn,
-    .card-footer button {
-      padding: 7px 11px;
-      font-size: 12px;
-    }
-
-    .btn-disabled {
-      opacity: 0.45;
-      pointer-events: none;
-    }
-
-    .empty-state {
-      text-align: center;
-      padding: 56px 20px;
-      background: var(--surface);
-      border: 1px dashed var(--border);
-      border-radius: var(--radius);
-      color: var(--muted);
-    }
-
-    /* Modal */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.5);
-      display: none;
+    .btn-open {
+      flex: 1;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 16px;
-      z-index: 50;
+      text-decoration: none;
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 13.5px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      transition: background 0.18s ease;
     }
 
-    .modal-backdrop.open {
-      display: flex;
+    .btn-open:hover {
+      background: var(--primary-hover);
     }
 
-    .modal {
+    .btn-copy {
+      border: 1px solid var(--border);
       background: var(--surface);
-      border-radius: 16px;
-      width: 100%;
-      max-width: 520px;
-      padding: 22px;
-      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.2);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 12.5px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.18s ease;
     }
 
-    .modal h2 {
-      font-size: 17px;
-      margin-bottom: 6px;
+    .btn-copy:hover {
+      background: var(--surface-soft);
+      border-color: #cbd5e1;
     }
 
-    .modal p {
+    .empty {
+      grid-column: 1 / -1;
+      background: var(--surface);
+      border: 1px dashed #cbd5e1;
+      border-radius: var(--radius);
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 36px;
+      text-align: center;
       font-size: 13px;
       color: var(--muted);
-      margin-bottom: 14px;
-    }
-
-    .modal input[type="url"],
-    .modal textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      font-family: inherit;
-      font-size: 13px;
-      margin-bottom: 14px;
-    }
-
-    .modal textarea {
-      min-height: 150px;
-      resize: vertical;
-    }
-
-    .modal-actions {
-      display: flex;
-      justify-content: flex-end;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: #0f172a;
-      color: #fff;
-      padding: 10px 16px;
-      border-radius: 10px;
-      font-size: 13px;
-      opacity: 0;
-      transform: translateY(10px);
-      transition: all 0.2s ease;
-      z-index: 60;
-      pointer-events: none;
-    }
-
-    .toast.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    @media (max-width: 768px) {
-      .hero-banner {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 22px 20px;
-      }
-      .hero-text h2 {
-        font-size: 20px;
-      }
-      .hero-art svg {
-        width: 185px;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .list .card {
-        flex-direction: column;
-        align-items: stretch;
-      }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <div class="topbar">
-        <div class="brand">
-          <div class="brand-badge">FT</div>
-          <div>
-            <h1>FTWOO DIGITAL</h1>
-            <p>Portal Katalog 150 Seri Worksheet Anak</p>
-          </div>
-        </div>
-        <div class="header-actions">
-          <button id="exportBtn" type="button">Export Link (JSON)</button>
-          <button id="importBtn" type="button">Import Link</button>
-          <button id="resetBtn" type="button">Reset Link</button>
-        </div>
-      </div>
-    </div>
-  </header>
+  <div class="container">
+    <header class="hero">
+      <div class="badge">FTWOO DIGITAL • PORTAL AKSES PERMANEN</div>
+      <h1>Katalog 150 Seri Edukasi &amp; Worksheet Anak</h1>
+      <p>Pilih atau cari seri materi yang dibutuhkan, lalu klik <strong>Buka</strong> untuk mengakses file langsung di Google Drive.</p>
+    </header>
 
-  <main class="container">
-    <!-- Banner Visual Bagian Atas -->
-    <section class="hero-banner" aria-label="Banner Katalog FTWOO DIGITAL">
-      <div class="hero-text">
-        <span class="hero-pill">Koleksi Lengkap • Siap Cetak (PDF)</span>
-        <h2>150 Seri Worksheet Edukasi & Aktivitas Anak</h2>
-        <p>Temukan lembar belajar interaktif mulai dari Hijaiyah, Mewarnai, Mengenal Hewan & Buah, hingga Calistung & Motorik Halus dalam satu portal praktis.</p>
-        <div class="hero-badges">
-          <span>📚 6 Kategori Utama</span>
-          <span>🖨️ Format Siap Print</span>
-          <span>🔗 Akses Cepat Google Drive</span>
-        </div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 260 185" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <!-- Kartu Worksheet Belakang -->
-          <rect x="26" y="24" width="122" height="142" rx="14" transform="rotate(-7 26 24)" fill="#DBEAFE"/>
-          <rect x="40" y="42" width="52" height="8" rx="4" transform="rotate(-7 40 42)" fill="#93C5FD"/>
-          <rect x="43" y="58" width="84" height="6" rx="3" transform="rotate(-7 43 58)" fill="#BFDBFE"/>
-          <!-- Kartu Worksheet Utama -->
-          <rect x="74" y="16" width="136" height="154" rx="16" fill="#FFFFFF"/>
-          <rect x="90" y="32" width="44" height="16" rx="8" fill="#FEF3C7"/>
-          <circle cx="100" cy="40" r="4" fill="#F59E0B"/>
-          <rect x="108" y="38" width="18" height="4" rx="2" fill="#D97706"/>
-          <!-- Ilustrasi Bintang & Bentuk -->
-          <rect x="90" y="58" width="104" height="54" rx="10" fill="#EFF6FF"/>
-          <path d="M122 69L125.5 76.2L133.5 77.3L127.7 82.9L129.1 90.8L122 87L114.9 90.8L116.3 82.9L110.5 77.3L118.5 76.2L122 69Z" fill="#FBBF24"/>
-          <circle cx="164" cy="82" r="12" fill="#34D399"/>
-          <rect x="157" y="75" width="14" height="14" rx="3" fill="#A7F3D0"/>
-          <!-- Garis Latihan Menulis -->
-          <rect x="90" y="122" width="104" height="8" rx="4" fill="#E2E8F0"/>
-          <rect x="90" y="136" width="76" height="8" rx="4" fill="#E2E8F0"/>
-          <rect x="90" y="150" width="54" height="8" rx="4" fill="#93C5FD"/>
-          <!-- Pensil Warna -->
-          <g transform="rotate(24 216 96)">
-            <rect x="208" y="42" width="16" height="92" rx="4" fill="#F97316"/>
-            <rect x="208" y="42" width="16" height="16" rx="3" fill="#FDA4AF"/>
-            <polygon points="208,134 224,134 216,152" fill="#FDE68A"/>
-            <polygon points="213,145 219,145 216,152" fill="#1E293B"/>
-          </g>
-        </svg>
-      </div>
-    </section>
-
-    <section class="controls">
+    <section class="controls" aria-label="Pencarian dan filter katalog">
       <div class="search-row">
-        <div class="search-box">
-          <span class="search-icon">🔍</span>
-          <input id="searchInput" type="search" placeholder="Cari nomor seri atau judul worksheet (contoh: Hijaiyah, Hewan, Mewarnai, 012)..." />
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="Cari judul seri atau nomor (contoh: Hijaiyah, Mewarnai, Buah, 12)..."
+            autocomplete="off"
+          />
         </div>
-        <div class="view-toggle" role="group" aria-label="Mode tampilan">
-          <button id="gridViewBtn" class="active" type="button">Grid</button>
-          <button id="listViewBtn" type="button">List</button>
-        </div>
+        <div class="stats" id="statsText">Menampilkan 150 dari 150 seri</div>
       </div>
-      <div id="categoryBar" class="categories"></div>
+      <div class="categories" id="categoryList"></div>
     </section>
 
-    <div class="stats-bar">
-      <span id="countInfo">Menampilkan 150 dari 150 seri</span>
-      <span id="linkedInfo">0 / 150 link terpasang</span>
-    </div>
+    <main class="grid" id="catalogGrid"></main>
 
-    <div id="catalogContainer" class="grid"></div>
-    <div id="emptyState" class="empty-state" style="display: none;">
-      Tidak ada seri worksheet yang cocok dengan pencarian atau kategori tersebut.
-    </div>
-  </main>
-
-  <!-- Modal Edit Link -->
-  <div id="editModal" class="modal-backdrop" aria-hidden="true">
-    <div class="modal">
-      <h2 id="modalTitle">Edit Link Seri</h2>
-      <p id="modalSubtitle">Masukkan tautan Google Drive atau folder materi untuk seri ini.</p>
-      <input id="linkInput" type="url" placeholder="https://drive.google.com/..." />
-      <div class="modal-actions">
-        <button id="clearSingleLinkBtn" type="button">Hapus Link</button>
-        <button id="cancelEditBtn" type="button">Batal</button>
-        <button id="saveLinkBtn" class="btn-primary" type="button">Simpan Link</button>
-      </div>
-    </div>
+    <footer>
+      FTWOO DIGITAL &copy; <span id="yearText"></span> &bull; Akses Materi Edukasi Anak
+    </footer>
   </div>
-
-  <!-- Modal Backup / Restore JSON -->
-  <div id="ioModal" class="modal-backdrop" aria-hidden="true">
-    <div class="modal">
-      <h2 id="ioTitle">Backup / Restore Link</h2>
-      <p id="ioDesc">Salin teks JSON untuk menyimpan cadangan atau tempel JSON untuk memulihkan link.</p>
-      <textarea id="ioTextarea"></textarea>
-      <div class="modal-actions">
-        <button id="closeIoBtn" type="button">Tutup</button>
-        <button id="copyIoBtn" type="button">Salin JSON</button>
-        <button id="applyIoBtn" class="btn-primary" type="button" style="display: none;">Terapkan JSON</button>
-      </div>
-    </div>
-  </div>
-
-  <div id="toast" class="toast"></div>
 
   <script>
-    const STORAGE_KEY = "ftwoo_digital_worksheet_links_v1";
-
-    const CATEGORIES = [
-      "Semua",
-      "Edukasi Islam",
-      "Mewarnai & Seni",
-      "Hewan & Alam",
-      "Buah & Sayur",
-      "Huruf, Angka & Logika",
-      "Aktivitas & Motorik"
+    const SERIES_DATA = [
+      { id: 1, title: "30 days activities tracing & coloring", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1Vw4dgOJVhQSwOoout1UbWRv7HbQ35wD7/view" },
+      { id: 2, title: "164 Halaman Printable Mewarnai Dinosaurus - Kualitas HD", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1QWfTQSZx5MkNASwkng6rw8vFOSA7ggvf/view" },
+      { id: 3, title: "Activity Ramadhan For Kids", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1-X0UCuvx9bpGon7xC2mwvXGpVbhqFSJA/view" },
+      { id: 4, title: "Alat alat sekolah", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1BmYMANisamMjCd8T9TuXpB5CzTgI9OVC/view" },
+      { id: 5, title: "Alat Berat", category: "Kendaraan & Transportasi", link: "https://drive.google.com/file/d/1IMQtuoLQaIu7TvQAgqy4iEK5yK0rt9P7/view" },
+      { id: 6, title: "Alat Kebun", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1Kp_deGuBHYYyHq-vXo5_gBfNWxanwVYp/view" },
+      { id: 7, title: "Alat Musik", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1fhEgKU3ta6s9tQ1sDOdED9RK01NmpS2j/view" },
+      { id: 8, title: "Angka dalam Bahasa Arab", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1tk34cIS1qyUPri54wgsaMXAV4Ai60KTG/view" },
+      { id: 9, title: "Animals 12", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1sJ0quPKBOUkOZw4kvcy-R64WeWvoXAwL/view" },
+      { id: 10, title: "Animals", category: "Hewan & Alam", link: "https://drive.google.com/file/d/10cWXIp9yn4BlxOp5-f17btNzMsFgO3B6/view" },
+      { id: 11, title: "Asmaul Husna", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1kvxzN3G_vPePvGo-tKGFWuHUvFv_suir/view" },
+      { id: 12, title: "Ayo Mewarnai", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1MBxKdnpq04qlTMGb8Ilt-cBksA03Y1A6/view" },
+      { id: 13, title: "Bangunan", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1n2WPvUJqOvj0GZSmJbhwKLtwN46pEfI4/view" },
+      { id: 14, title: "BARANG DI RUMAH", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1sCb13joBIi4jlCf558y-y3PGtpxxjetn/view" },
+      { id: 15, title: "BELAJAR MEWARNAI BUAH", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1crQ7STUc9PGvfvNHSmOLx9pMs9AItk1G/view" },
+      { id: 16, title: "Benda Di Rumah", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1C0EVvLgOJftzKgKX4LjOCThxacccKW3r/view" },
+      { id: 17, title: "Binatang Buas & Jinak", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1CALGS3zSNy9o39I76lJXF4rMELwpbhaJ/view" },
+      { id: 18, title: "Binatang Buas dan Jinak", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1XwLO6qC0ljIkwJd07ifK5P7VmqL02udy/view" },
+      { id: 19, title: "BINATANG LAUT", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1G23-iukkXhGnNCh0pGNioR2X8MpTBVH4/view" },
+      { id: 20, title: "BUAH BUAHAN", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1h8aHOwH3YTnJvC8WDSagj4ShBSbCbM8s/view" },
+      { id: 21, title: "Bulan Hijriyah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1OPYyyvdYX9ugcTPiKsE-shYnNzPu5Gwl/view" },
+      { id: 22, title: "BUNGA OUTLINE", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1fDdxBZzTwDKJH7jATYL0_FMlne0vSXm5/view" },
+      { id: 23, title: "CAMPURAN", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1MRnuMbgQyM_2G5VeKzyhSYLl_hlw6vrv/view" },
+      { id: 24, title: "Coloring Fruits for Kids", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1EBM6_DAZNtVKKne0_CkThTy9sf2rDNge/view" },
+      { id: 25, title: "Doa-doa Pendek", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1RGbkcPjJXya0LP4kOamJeTtYS52L3zlv/view" },
+      { id: 26, title: "games Letter", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1tfPgaLanFQyPc8PSoUEdA0C9WzKDjXlW/view" },
+      { id: 27, title: "Hadits-hadits Pendek", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1lDjEkijEOx3VxSMZYcoPZPRhzenBUIoR/view" },
+      { id: 28, title: "Hafalan Doa Harian Anak", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1gjNqI-sgiutJfJcfk9fmLbaVJMxz2n9v/view" },
+      { id: 29, title: "Haji dan Umroh", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1D_sEET7RhHAovYQotgtDhYoopPXiqcQL/view" },
+      { id: 30, title: "Hari Besar Islam", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1FNSIkAOCV-dHTbybCulnzc5uSietMCW4/view" },
+      { id: 31, title: "Hari Kiamat", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1wauWk7ET4ro5z-twd5PnyFcrD-semxzp/view" },
+      { id: 32, title: "Hewan Buas", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1WG3YDgBoDLYfiwunXL3tBQuELr8_-J0V/view" },
+      { id: 33, title: "Hewan Herbivora", category: "Hewan & Alam", link: "https://drive.google.com/file/d/19aphlrcWieTP1eByej-UfqWfer1qvLZO/view" },
+      { id: 34, title: "Hewan Lucu", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1ZS1Qe2zm0ghpzWpOWzTqQX086yJ6e1e9/view" },
+      { id: 35, title: "HEWAN OUTLINE", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1uEkfBJqCNr3Nfs__60Oes1MjgQwUKLHQ/view" },
+      { id: 36, title: "Huruf Hijaiyah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1Ua6rpHl9ihvAiy4mgaEeKd-cq8jsnaRc/view" },
+      { id: 37, title: "Hwan Laut", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1x70mFfjZi10jEJoPJ7P4jtwKeBURivx0/view" },
+      { id: 38, title: "Jurnal Ramadhan For Mom", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1BVbDdiipb9Tcpn2eq2_gecheyqAryNgt/view" },
+      { id: 39, title: "Kalimat Thayyibah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1mgK6QqLb_HGhvcENIvzzC_y1hFeAI24M/view" },
+      { id: 40, title: "Kelapa", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1-0bbes58dggMmGgAkjDiNDmZKirQg2V4/view" },
+      { id: 41, title: "Kendaraan", category: "Kendaraan & Transportasi", link: "https://drive.google.com/file/d/1tUvaXx2MrD0bfSOhTAut4ZJkRKnsV24O/view" },
+      { id: 42, title: "LABIRIN", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1KA7mRQzHycnOuLv8hAjXxIeExuOcJuNZ/view" },
+      { id: 43, title: "Lain-lain", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1TxCeLKNcE6c6JMMvXcFQZEYqwz2unlpx/view" },
+      { id: 44, title: "MACAM MACAM UNGGAS", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1lsKtX4gjYnaoS6B5C4C5JKDJFLD5Rfco/view" },
+      { id: 45, title: "Makanan Halal", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1ZS9oGU6WvKjXRMUENJnDPmXkYm1g9L1t/view" },
+      { id: 46, title: "Mengenal Buah (1)", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1orqgCxmyJn38OmAoKumdXi-bpb1N5Ljz/view" },
+      { id: 47, title: "Mengenal Buah B", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/171nhBX4jSJ0W3-1iCguuigrYk7Qx_TRV/view" },
+      { id: 48, title: "Mengenal Harakat", category: "Edukasi Islam", link: "https://drive.google.com/file/d/12wIPnB7kk5sSdwoFGpGeJu1EKjyTlWci/view" },
+      { id: 49, title: "Mengenal Profesi (1)", category: "Profesi & Aktivitas", link: "https://drive.google.com/file/d/1T4fugD6MmAoZrLOKpM1KYhJj6TuZDZ7M/view" },
+      { id: 50, title: "Mengenal Profesi B", category: "Profesi & Aktivitas", link: "https://drive.google.com/file/d/1Ubdh54p850Ua2fmbpIveQOYrP96Fngn8/view" },
+      { id: 51, title: "Mengenal Sayur-Sayuran", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/198YJzU2JSauUHoiLkKy_55wYnZo68khX/view" },
+      { id: 52, title: "Mewarnai & Tebak Gambar", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1UfoUawnnQFHGGW2EfDUOxfqunA94-b-n/view" },
+      { id: 53, title: "Mewarnai Alat Berat", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1oLqifr2cyRHdhgD_wj2maKs1e2fztYN2/view" },
+      { id: 54, title: "Mewarnai Alat Elektronik", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1c6xF1Zig4s4fijtZJaMCRAUGCV3LqF1I/view" },
+      { id: 55, title: "Mewarnai Alat Musik (1)", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1Av-5QhTBY-vwJrhs-MX-C0Ch5yLrxYRP/view" },
+      { id: 56, title: "Mewarnai Alat Musik 2", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1kKg7uyQu1yyrvYV_Q6ZbaLRXIBb_4MLm/view" },
+      { id: 57, title: "Mewarnai Animals", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1qqZ-KdOFY8j0yU2xivftbFpNKhydBg-_/view" },
+      { id: 58, title: "Mewarnai Astronot", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1ww_QAK6U1DNFp9EgUQN8xtqQ61vcneTh/view" },
+      { id: 59, title: "Mewarnai Bangunan", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1FwRU97cvAMESSguVLeHolq_qUmO6Yoou/view" },
+      { id: 60, title: "Mewarnai Bendera", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1uQ6ffkSGUy6uz0iR3hlHRN6VZvHwdz5K/view" },
+      { id: 61, title: "Mewarnai Binatang_20260131_051538_0000", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1nyLVtfPHTMf84e8caBZLlnoy6tz4x12h/view" },
+      { id: 62, title: "Mewarnai Binatang", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/12bR6MVzV1CWAH8knN8Qq4klZi2YQcnen/view" },
+      { id: 63, title: "Mewarnai Boneka", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1G6fqf_tcSOfL73Bunih5xiYyHZtz3Upq/view" },
+      { id: 64, title: "MEWARNAI BUAH SEGAR", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1qv3QqTK1Zf_I3bGKk9n3Nyl-ncoGhZFT/view" },
+      { id: 65, title: "Mewarnai Buah_20260130_212511_0000", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/19oqYFi6zpxxFx8ERphSSievwGRHJEEGg/view" },
+      { id: 66, title: "Mewarnai Buah-1", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1rfuSa4xnwt8WsdYQl3veENNxtmIEWRzv/view" },
+      { id: 67, title: "Mewarnai Buah-2", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/10jZUbMqVx60dmCwzY4r2OnCWxmeC9NhS/view" },
+      { id: 68, title: "Mewarnai Buah-3", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/10SRLqa7ymohuIlQ46TLG_JUmHYaeV9An/view" },
+      { id: 69, title: "Mewarnai Buah", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1xH7nnOuSFJ5ydAnr4mmthKyeMWYIqjDN/view" },
+      { id: 70, title: "Mewarnai Bunga-1", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1UaUgi7yco_OyBtx0DfRUoWgavAHmdvLt/view" },
+      { id: 71, title: "Mewarnai Bunga-2", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1VaMmBO-5eYJ_3_G7zl9CcsDNITtlwHBb/view" },
+      { id: 72, title: "Mewarnai Bunga-3", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1lpmyfwRBZOqlQbybbn0AlV5H-2F00R3y/view" },
+      { id: 73, title: "Mewarnai Bunga", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1vAaaYg6AYjIrPrsnZl4YOEGGGfUrllyf/view" },
+      { id: 74, title: "Mewarnai Gedung", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1qvpGQQGWO6u-HfjR4As4bZxiy60oXKE8/view" },
+      { id: 75, title: "Mewarnai Hewan (1)", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/17VHYDxkikfStFOG1CFGVQjjnCfUB4SK8/view" },
+      { id: 76, title: "Mewarnai Hewan 2", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1FnrF9P1SH_4ThW2A-RtWpjuN4xZ8iE_x/view" },
+      { id: 77, title: "Mewarnai Hewan 3", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1FmR4g5mB7OAm63OSJS1seUIov3thySId/view" },
+      { id: 78, title: "Mewarnai Hewan 4", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1OaJN8ggxknRkosYCSyfazRB2UqY64rbL/view" },
+      { id: 79, title: "Mewarnai Hewan 5", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1kHphSaMSJIEWfEy2aJ2D26wn24Cghm_O/view" },
+      { id: 80, title: "Mewarnai Hewan 6", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1ozDuLrcy_9opWZo82lgzHWoWXvrKZMEd/view" },
+      { id: 81, title: "MEWARNAI HEWAN 30 LEMBAR", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1ikW0hDRKHBtHrmkOnx5cc2XRjW4icxP7/view" },
+      { id: 82, title: "Mewarnai Hewan A", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1j-diE5zOXOVP53EJGNsXLLIGG8JPsjv_/view" },
+      { id: 83, title: "MEWARNAI HEWAN B", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1ITqPuRLNdY465_qyzha1eB-KJfLLaQmz/view" },
+      { id: 84, title: "MEWARNAI INDONESIA", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1lp-jQglPGpzrDdtiMoVaXns3NZT_fiuj/view" },
+      { id: 85, title: "Mewarnai Kendaraan (1)", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1sTrWlpx9tJr5vSFPxLn8gB1wtjKIn-S3/view" },
+      { id: 86, title: "Mewarnai Kendaraan_20260130_205629_0000", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1cG8NSSMfIFVGMnmd7YRkPSoYTK6IXayh/view" },
+      { id: 87, title: "MEWARNAI KENDARAAN", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1pkjYcTs5A1ziVDgmW6GjqPFibH4fRLG0/view" },
+      { id: 88, title: "Mewarnai Makanan Khas Indonesia", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1KOoeYmrh3TCU_kbCbEmE9_kOsL5X5QMJ/view" },
+      { id: 89, title: "Mewarnai Maknan Indo", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1X0ZrnQKE_2dK53yVkW_2pxj-SUkgebt4/view" },
+      { id: 90, title: "Mewarnai Peta", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1lGfzn31Qw6bylkmDdLINDtKYfSLijKhn/view" },
+      { id: 91, title: "Mewarnai Pohon", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1tWSlGxj5CTYZpx0ap3HspJzZLaN3itVF/view" },
+      { id: 92, title: "Mewarnai Sayur (1)", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/18Cdlk95uqi9MiQUoIgqEEuOyHaDYhm28/view" },
+      { id: 93, title: "Mewarnai Sayur 10 hal", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/131l1F5hz_s_4xO5MNE-7hnfE1mehf1i3/view" },
+      { id: 94, title: "Mewarnai Sayur A", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/18qagpbOFTxiJYZir7gBoHq3k8jhKPaMX/view" },
+      { id: 95, title: "Mewarnai Sayur-1", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/16BEHRD461Xbiw6SzLwBVHvpRDthAbLpq/view" },
+      { id: 96, title: "Mewarnai", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1HqEUKc-TsQOCmO9sqmrUObTTIaUm4rAt/view" },
+      { id: 97, title: "Muslim - 99 Asmaul Husna", category: "Edukasi Islam", link: "https://drive.google.com/file/d/10aq_Z4t-3tMu1q5GngV6WWHWLaL46EAK/view" },
+      { id: 98, title: "Muslim - Huruf Hijaiyah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1eqo8QezPPGT5zfPYa2EciXUkrp-TlSEA/view" },
+      { id: 99, title: "Muslim - Kaligrafi", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1_eEC4QirtymgQEn95TIGle2nCawBNeUV/view" },
+      { id: 100, title: "Muslim - Menulis Huruf Hijaiyah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1uzeG3cre_uMHuYkJgqovduC9RNpsFY8X/view" },
+      { id: 101, title: "Muslim", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1v-z5IMuB56s7MR_eUXA8tFv848m6hpvy/view" },
+      { id: 102, title: "Nabi dan Rasul", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1AXfvi77dKZwgs07uHy2HM4S_S2JEnLbS/view" },
+      { id: 103, title: "Najis dalam Islam", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1aiLeRqyboBox8cj-fe2PlxK76a8ziwDl/view" },
+      { id: 104, title: "Nama Malaikat", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1RjBplGS4pXlvYLXoj3PwAMPdJbwr1deb/view" },
+      { id: 105, title: "Ohana Worksheet Anak Muslim", category: "Edukasi Islam", link: "https://docs.google.com/spreadsheets/d/1Su5o-fovj27TGws9pizQm7G92sJMkbve/edit" },
+      { id: 106, title: "OLAHRAGA-1", category: "Profesi & Aktivitas", link: "https://drive.google.com/file/d/1LyROVr0PqX2gB3Pd09akT6wNBshjfjfS/view" },
+      { id: 107, title: "Pakaian Adat Indonesia", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1Xscvf_UjfUzwPzj0RvegtL21CrzF9WK1/view" },
+      { id: 108, title: "Perbuatan Terpuji", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1ePe06WnjrI9-IC1YfXPbna5TfiLe23qD/view" },
+      { id: 109, title: "Puasa", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1rAZX47-eoGRYM_u_UluVcSu7JtN4E4NX/view" },
+      { id: 110, title: "Rukun Iman dan Islam", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1HVvUOTxA1JDipQB0udZFzI4B6gcGrPSB/view" },
+      { id: 111, title: "Seri Alfabet", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1DolFHQ8KaBlGmDL39cxUijgFgdqo8Bk5/view" },
+      { id: 112, title: "Seri Benda di Sekitar Kita", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1dfmlCW8YM0w--AnmA4ZOPYSiwuY7tw57/view" },
+      { id: 113, title: "Seri Berhitung", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1aRpwcg-cIgF-9l7L3nLtnYayQQgLEto_/view" },
+      { id: 114, title: "Seri Buah_20260125_130227_0000", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1nPAjDT1EavHuMgHnUdC2pvMP_ZgV8WuE/view" },
+      { id: 115, title: "Seri Buah-buahan", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1_IkfBOaFNxtlOILNOR65dUYZPmZs6_rm/view" },
+      { id: 116, title: "Seri Buah", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1heoE0n1gNmjITd3oaLCwKSOsanbadSCi/view" },
+      { id: 117, title: "Seri Dinosaurus", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1yzGH6sulWghtpqgAdbxxsuk3GyoHvM5t/view" },
+      { id: 118, title: "Seri Hewan", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1cUyx4XxOpX-UjObAHMsdDQt3TAW5Ej-l/view" },
+      { id: 119, title: "Seri Kendaraan", category: "Kendaraan & Transportasi", link: "https://drive.google.com/file/d/1qh6ASFXsyZrRq-2YSY8lJsdCoqEkRugv/view" },
+      { id: 120, title: "Seri Mengenal Anggota Tubuh", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1-U8tJ7Bja_hT0RlQ4hAqDBurDQi9QAl6/view" },
+      { id: 121, title: "SERI MENGENAL BUAH", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1dxdu422lZsAuO-DCnzL9ElTvSe8Iay17/view" },
+      { id: 122, title: "Seri Mengenal Tempat", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/18nxekA4FXLkT5qHRQca3Lw4VqXqvru7p/view" },
+      { id: 123, title: "Seri Mengenal Waktu", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1pS3KPfa1sLteg2ErSY_f8SoiYjCKdHDN/view" },
+      { id: 124, title: "Seri Mewarnai Buah_20260126_053416_0000", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1cn5CZ1aS3DBX6aE4GHHX__3K581pyomY/view" },
+      { id: 125, title: "Seri Mewarnai Burung", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1xZHSjJ8v40ReXwwQ--r38SDgkLaXALu-/view" },
+      { id: 126, title: "Seri Mewarnai Hewan C", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1I1dZjbt6WXE988F6IrHNNBQV9jsQkOxE/view" },
+      { id: 127, title: "Seri Mewarnai Hewan-1", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1tpIpk8ab79SD-inrxMcBMBwPBaw_AV4E/view" },
+      { id: 128, title: "Seri Mewarnai Hewan", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1VGvhChk7D02DY4GvQpsu1t8HeMTvOv_Q/view" },
+      { id: 129, title: "Seri Mewarnai", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1wvJFCnB5v3XkdqCWT3xmR1lI9DYQuQuF/view" },
+      { id: 130, title: "Seri Profesi New", category: "Profesi & Aktivitas", link: "https://drive.google.com/file/d/1GIDnBFWx1bI-xsRwCCNqXdCP2Tq6o9QK/view" },
+      { id: 131, title: "Seri Profesi", category: "Profesi & Aktivitas", link: "https://drive.google.com/file/d/1mrwbcSLtOeT6hXy6421BOIBfQ8IWtQBK/view" },
+      { id: 132, title: "Seri Sayur-sayuran", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1tw3Ip6kgeiNDuEGTDm22WeqU4Pl4ytL_/view" },
+      { id: 133, title: "Seri Sayuran", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1rugcP4zbln8jEtVxo1BAVHAnW7g1jtj2/view" },
+      { id: 134, title: "Sholat dan Wudhu", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1vodkt27srdqhnhFbKMUITCaRvxXEV7U2/view" },
+      { id: 135, title: "Sifat-sifat Allah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1t6npSQqhdGTtzHgRrkULMZWOpwYmDM2J/view" },
+      { id: 136, title: "Surat-surat Pendek 1", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1q6bplODwb3jxpBmV1Z0eDj3n9ahb8Qnq/view" },
+      { id: 137, title: "Surat-surat Pendek", category: "Edukasi Islam", link: "https://drive.google.com/file/d/17wiVTkjacp2zrAOLrRHLjn7d3s4tC4Au/view" },
+      { id: 138, title: "Surga Neraka", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1hhmXyJFwu2uhGR0yFo2pZHJ7Rxb02PEB/view" },
+      { id: 139, title: "TATA SURYA", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1ZAzNcBitD9R0a1ZqoGnEwqNrmjiwPSEn/view" },
+      { id: 140, title: "Tips Mendidik Anak Sholeh & Sholehah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1ja2nAGoDAv6ji4RPdeHsOdGTBqtncr3G/view" },
+      { id: 141, title: "Traking Line", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1m9M0jr_tJ0ZkI-7kgdYIEpe8xEOlCO6N/view" },
+      { id: 142, title: "Tranportasi", category: "Kendaraan & Transportasi", link: "https://drive.google.com/file/d/1DlYE48YZixfzSngnZJD51Hwcnw60HrBx/view" },
+      { id: 143, title: "Alphabet flashcards for kids", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1p7t5TFHpZ-pFqYDCf2PpOKbKWFz6Io5b/view" },
+      { id: 144, title: "Worksheet Mewarnai Bunga", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1nWO6rHZm1zRHJMN5FnmVV8-c3zQLyhF6/edit" },
+      { id: 145, title: "Worksheet Mewarnai Hewan Laut", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1nYGS44uOcoar5taThZ1-u7Nz8SMD12Ja/edit" },
+      { id: 146, title: "Worksheet Mewarnai Hewan", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1NItfBVfa-0z3up8m1cnSyrQ1-FGG111p/edit" },
+      { id: 147, title: "Worksheet Mewarnai Planet", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1P8jryu82rs9mO_143XVaHsAwXiUWduSP/edit" },
+      { id: 148, title: "Worksheet Mewarnai Profesi", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1d6gN4wseI8Ky5CnBM7oVi2p3vIQPn3w2/edit" },
+      { id: 149, title: "Worksheet Mewarnai Sayuran", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1CcGl_1O0dY5jANNAl6DQc3uqj-xlont9/edit" },
+      { id: 150, title: "Worksheet Mewarnai Transportasi", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1BfDgxcc6Vw3c5Kn46P8lifBeBiTbPohd/edit" }
     ];
 
-    // 150 Seri Worksheet FTWOO DIGITAL
-    const SERIES_DATA = [
-  { id: 1, title: "30 days activities tracing & coloring", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1Vw4dgOJVhQSwOoout1UbWRv7HbQ35wD7/view" },
-  { id: 2, title: "164 Halaman Printable Mewarnai Dinosaurus - Kualitas HD", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1QWfTQSZx5MkNASwkng6rw8vFOSA7ggvf/view" },
-  { id: 3, title: "Activity Ramadhan For Kids", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1-X0UCuvx9bpGon7xC2mwvXGpVbhqFSJA/view" },
-  { id: 4, title: "Alat alat sekolah", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1BmYMANisamMjCd8T9TuXpB5CzTgI9OVC/view" },
-  { id: 5, title: "Alat Berat", category: "Kendaraan & Transportasi", link: "https://drive.google.com/file/d/1IMQtuoLQaIu7TvQAgqy4iEK5yK0rt9P7/view" },
-  { id: 6, title: "Alat Kebun", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1Kp_deGuBHYYyHq-vXo5_gBfNWxanwVYp/view" },
-  { id: 7, title: "Alat Musik", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1fhEgKU3ta6s9tQ1sDOdED9RK01NmpS2j/view" },
-  { id: 8, title: "Angka dalam Bahasa Arab", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1tk34cIS1qyUPri54wgsaMXAV4Ai60KTG/view" },
-  { id: 9, title: "Animals 12", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1sJ0quPKBOUkOZw4kvcy-R64WeWvoXAwL/view" },
-  { id: 10, title: "Animals", category: "Hewan & Alam", link: "https://drive.google.com/file/d/10cWXIp9yn4BlxOp5-f17btNzMsFgO3B6/view" },
-  { id: 11, title: "Asmaul Husna", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1kvxzN3G_vPePvGo-tKGFWuHUvFv_suir/view" },
-  { id: 12, title: "Ayo Mewarnai", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1MBxKdnpq04qlTMGb8Ilt-cBksA03Y1A6/view" },
-  { id: 13, title: "Bangunan", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1n2WPvUJqOvj0GZSmJbhwKLtwN46pEfI4/view" },
-  { id: 14, title: "BARANG DI RUMAH", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1sCb13joBIi4jlCf558y-y3PGtpxxjetn/view" },
-  { id: 15, title: "BELAJAR MEWARNAI BUAH", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1crQ7STUc9PGvfvNHSmOLx9pMs9AItk1G/view" },
-  { id: 16, title: "Benda Di Rumah", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1C0EVvLgOJftzKgKX4LjOCThxacccKW3r/view" },
-  { id: 17, title: "Binatang Buas & Jinak", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1CALGS3zSNy9o39I76lJXF4rMELwpbhaJ/view" },
-  { id: 18, title: "Binatang Buas dan Jinak", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1XwLO6qC0ljIkwJd07ifK5P7VmqL02udy/view" },
-  { id: 19, title: "BINATANG LAUT", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1G23-iukkXhGnNCh0pGNioR2X8MpTBVH4/view" },
-  { id: 20, title: "BUAH BUAHAN", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1h8aHOwH3YTnJvC8WDSagj4ShBSbCbM8s/view" },
-  { id: 21, title: "Bulan Hijriyah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1OPYyyvdYX9ugcTPiKsE-shYnNzPu5Gwl/view" },
-  { id: 22, title: "BUNGA OUTLINE", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1fDdxBZzTwDKJH7jATYL0_FMlne0vSXm5/view" },
-  { id: 23, title: "CAMPURAN", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1MRnuMbgQyM_2G5VeKzyhSYLl_hlw6vrv/view" },
-  { id: 24, title: "Coloring Fruits for Kids", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1EBM6_DAZNtVKKne0_CkThTy9sf2rDNge/view" },
-  { id: 25, title: "Doa-doa Pendek", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1RGbkcPjJXya0LP4kOamJeTtYS52L3zlv/view" },
-  { id: 26, title: "games Letter", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1tfPgaLanFQyPc8PSoUEdA0C9WzKDjXlW/view" },
-  { id: 27, title: "Hadits-hadits Pendek", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1lDjEkijEOx3VxSMZYcoPZPRhzenBUIoR/view" },
-  { id: 28, title: "Hafalan Doa Harian Anak", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1gjNqI-sgiutJfJcfk9fmLbaVJMxz2n9v/view" },
-  { id: 29, title: "Haji dan Umroh", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1D_sEET7RhHAovYQotgtDhYoopPXiqcQL/view" },
-  { id: 30, title: "Hari Besar Islam", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1FNSIkAOCV-dHTbybCulnzc5uSietMCW4/view" },
-  { id: 31, title: "Hari Kiamat", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1wauWk7ET4ro5z-twd5PnyFcrD-semxzp/view" },
-  { id: 32, title: "Hewan Buas", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1WG3YDgBoDLYfiwunXL3tBQuELr8_-J0V/view" },
-  { id: 33, title: "Hewan Herbivora", category: "Hewan & Alam", link: "https://drive.google.com/file/d/19aphlrcWieTP1eByej-UfqWfer1qvLZO/view" },
-  { id: 34, title: "Hewan Lucu", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1ZS1Qe2zm0ghpzWpOWzTqQX086yJ6e1e9/view" },
-  { id: 35, title: "HEWAN OUTLINE", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1uEkfBJqCNr3Nfs__60Oes1MjgQwUKLHQ/view" },
-  { id: 36, title: "Huruf Hijaiyah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1Ua6rpHl9ihvAiy4mgaEeKd-cq8jsnaRc/view" },
-  { id: 37, title: "Hwan Laut", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1x70mFfjZi10jEJoPJ7P4jtwKeBURivx0/view" },
-  { id: 38, title: "Jurnal Ramadhan For Mom", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1BVbDdiipb9Tcpn2eq2_gecheyqAryNgt/view" },
-  { id: 39, title: "Kalimat Thayyibah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1mgK6QqLb_HGhvcENIvzzC_y1hFeAI24M/view" },
-  { id: 40, title: "Kelapa", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1-0bbes58dggMmGgAkjDiNDmZKirQg2V4/view" },
-  { id: 41, title: "Kendaraan", category: "Kendaraan & Transportasi", link: "https://drive.google.com/file/d/1tUvaXx2MrD0bfSOhTAut4ZJkRKnsV24O/view" },
-  { id: 42, title: "LABIRIN", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1KA7mRQzHycnOuLv8hAjXxIeExuOcJuNZ/view" },
-  { id: 43, title: "Lain-lain", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1TxCeLKNcE6c6JMMvXcFQZEYqwz2unlpx/view" },
-  { id: 44, title: "MACAM MACAM UNGGAS", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1lsKtX4gjYnaoS6B5C4C5JKDJFLD5Rfco/view" },
-  { id: 45, title: "Makanan Halal", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1ZS9oGU6WvKjXRMUENJnDPmXkYm1g9L1t/view" },
-  { id: 46, title: "Mengenal Buah (1)", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1orqgCxmyJn38OmAoKumdXi-bpb1N5Ljz/view" },
-  { id: 47, title: "Mengenal Buah B", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/171nhBX4jSJ0W3-1iCguuigrYk7Qx_TRV/view" },
-  { id: 48, title: "Mengenal Harakat", category: "Edukasi Islam", link: "https://drive.google.com/file/d/12wIPnB7kk5sSdwoFGpGeJu1EKjyTlWci/view" },
-  { id: 49, title: "Mengenal Profesi (1)", category: "Profesi & Aktivitas", link: "https://drive.google.com/file/d/1T4fugD6MmAoZrLOKpM1KYhJj6TuZDZ7M/view" },
-  { id: 50, title: "Mengenal Profesi B", category: "Profesi & Aktivitas", link: "https://drive.google.com/file/d/1Ubdh54p850Ua2fmbpIveQOYrP96Fngn8/view" },
-  { id: 51, title: "Mengenal Sayur-Sayuran", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/198YJzU2JSauUHoiLkKy_55wYnZo68khX/view" },
-  { id: 52, title: "Mewarnai & Tebak Gambar", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1UfoUawnnQFHGGW2EfDUOxfqunA94-b-n/view" },
-  { id: 53, title: "Mewarnai Alat Berat", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1oLqifr2cyRHdhgD_wj2maKs1e2fztYN2/view" },
-  { id: 54, title: "Mewarnai Alat Elektronik", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1c6xF1Zig4s4fijtZJaMCRAUGCV3LqF1I/view" },
-  { id: 55, title: "Mewarnai Alat Musik (1)", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1Av-5QhTBY-vwJrhs-MX-C0Ch5yLrxYRP/view" },
-  { id: 56, title: "Mewarnai Alat Musik 2", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1kKg7uyQu1yyrvYV_Q6ZbaLRXIBb_4MLm/view" },
-  { id: 57, title: "Mewarnai Animals", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1qqZ-KdOFY8j0yU2xivftbFpNKhydBg-_/view" },
-  { id: 58, title: "Mewarnai Astronot", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1ww_QAK6U1DNFp9EgUQN8xtqQ61vcneTh/view" },
-  { id: 59, title: "Mewarnai Bangunan", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1FwRU97cvAMESSguVLeHolq_qUmO6Yoou/view" },
-  { id: 60, title: "Mewarnai Bendera", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1uQ6ffkSGUy6uz0iR3hlHRN6VZvHwdz5K/view" },
-  { id: 61, title: "Mewarnai Binatang_20260131_051538_0000", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1nyLVtfPHTMf84e8caBZLlnoy6tz4x12h/view" },
-  { id: 62, title: "Mewarnai Binatang", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/12bR6MVzV1CWAH8knN8Qq4klZi2YQcnen/view" },
-  { id: 63, title: "Mewarnai Boneka", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1G6fqf_tcSOfL73Bunih5xiYyHZtz3Upq/view" },
-  { id: 64, title: "MEWARNAI BUAH SEGAR", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1qv3QqTK1Zf_I3bGKk9n3Nyl-ncoGhZFT/view" },
-  { id: 65, title: "Mewarnai Buah_20260130_212511_0000", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/19oqYFi6zpxxFx8ERphSSievwGRHJEEGg/view" },
-  { id: 66, title: "Mewarnai Buah-1", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1rfuSa4xnwt8WsdYQl3veENNxtmIEWRzv/view" },
-  { id: 67, title: "Mewarnai Buah-2", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/10jZUbMqVx60dmCwzY4r2OnCWxmeC9NhS/view" },
-  { id: 68, title: "Mewarnai Buah-3", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/10SRLqa7ymohuIlQ46TLG_JUmHYaeV9An/view" },
-  { id: 69, title: "Mewarnai Buah", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1xH7nnOuSFJ5ydAnr4mmthKyeMWYIqjDN/view" },
-  { id: 70, title: "Mewarnai Bunga-1", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1UaUgi7yco_OyBtx0DfRUoWgavAHmdvLt/view" },
-  { id: 71, title: "Mewarnai Bunga-2", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1VaMmBO-5eYJ_3_G7zl9CcsDNITtlwHBb/view" },
-  { id: 72, title: "Mewarnai Bunga-3", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1lpmyfwRBZOqlQbybbn0AlV5H-2F00R3y/view" },
-  { id: 73, title: "Mewarnai Bunga", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1vAaaYg6AYjIrPrsnZl4YOEGGGfUrllyf/view" },
-  { id: 74, title: "Mewarnai Gedung", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1qvpGQQGWO6u-HfjR4As4bZxiy60oXKE8/view" },
-  { id: 75, title: "Mewarnai Hewan (1)", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/17VHYDxkikfStFOG1CFGVQjjnCfUB4SK8/view" },
-  { id: 76, title: "Mewarnai Hewan 2", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1FnrF9P1SH_4ThW2A-RtWpjuN4xZ8iE_x/view" },
-  { id: 77, title: "Mewarnai Hewan 3", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1FmR4g5mB7OAm63OSJS1seUIov3thySId/view" },
-  { id: 78, title: "Mewarnai Hewan 4", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1OaJN8ggxknRkosYCSyfazRB2UqY64rbL/view" },
-  { id: 79, title: "Mewarnai Hewan 5", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1kHphSaMSJIEWfEy2aJ2D26wn24Cghm_O/view" },
-  { id: 80, title: "Mewarnai Hewan 6", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1ozDuLrcy_9opWZo82lgzHWoWXvrKZMEd/view" },
-  { id: 81, title: "MEWARNAI HEWAN 30 LEMBAR", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1ikW0hDRKHBtHrmkOnx5cc2XRjW4icxP7/view" },
-  { id: 82, title: "Mewarnai Hewan A", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1j-diE5zOXOVP53EJGNsXLLIGG8JPsjv_/view" },
-  { id: 83, title: "MEWARNAI HEWAN B", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1ITqPuRLNdY465_qyzha1eB-KJfLLaQmz/view" },
-  { id: 84, title: "MEWARNAI INDONESIA", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1lp-jQglPGpzrDdtiMoVaXns3NZT_fiuj/view" },
-  { id: 85, title: "Mewarnai Kendaraan (1)", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1sTrWlpx9tJr5vSFPxLn8gB1wtjKIn-S3/view" },
-  { id: 86, title: "Mewarnai Kendaraan_20260130_205629_0000", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1cG8NSSMfIFVGMnmd7YRkPSoYTK6IXayh/view" },
-  { id: 87, title: "MEWARNAI KENDARAAN", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1pkjYcTs5A1ziVDgmW6GjqPFibH4fRLG0/view" },
-  { id: 88, title: "Mewarnai Makanan Khas Indonesia", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1KOoeYmrh3TCU_kbCbEmE9_kOsL5X5QMJ/view" },
-  { id: 89, title: "Mewarnai Maknan Indo", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1X0ZrnQKE_2dK53yVkW_2pxj-SUkgebt4/view" },
-  { id: 90, title: "Mewarnai Peta", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1lGfzn31Qw6bylkmDdLINDtKYfSLijKhn/view" },
-  { id: 91, title: "Mewarnai Pohon", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1tWSlGxj5CTYZpx0ap3HspJzZLaN3itVF/view" },
-  { id: 92, title: "Mewarnai Sayur (1)", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/18Cdlk95uqi9MiQUoIgqEEuOyHaDYhm28/view" },
-  { id: 93, title: "Mewarnai Sayur 10 hal", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/131l1F5hz_s_4xO5MNE-7hnfE1mehf1i3/view" },
-  { id: 94, title: "Mewarnai Sayur A", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/18qagpbOFTxiJYZir7gBoHq3k8jhKPaMX/view" },
-  { id: 95, title: "Mewarnai Sayur-1", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/16BEHRD461Xbiw6SzLwBVHvpRDthAbLpq/view" },
-  { id: 96, title: "Mewarnai", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1HqEUKc-TsQOCmO9sqmrUObTTIaUm4rAt/view" },
-  { id: 97, title: "Muslim - 99 Asmaul Husna", category: "Edukasi Islam", link: "https://drive.google.com/file/d/10aq_Z4t-3tMu1q5GngV6WWHWLaL46EAK/view" },
-  { id: 98, title: "Muslim - Huruf Hijaiyah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1eqo8QezPPGT5zfPYa2EciXUkrp-TlSEA/view" },
-  { id: 99, title: "Muslim - Kaligrafi", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1_eEC4QirtymgQEn95TIGle2nCawBNeUV/view" },
-  { id: 100, title: "Muslim - Menulis Huruf Hijaiyah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1uzeG3cre_uMHuYkJgqovduC9RNpsFY8X/view" },
-  { id: 101, title: "Muslim", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1v-z5IMuB56s7MR_eUXA8tFv848m6hpvy/view" },
-  { id: 102, title: "Nabi dan Rasul", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1AXfvi77dKZwgs07uHy2HM4S_S2JEnLbS/view" },
-  { id: 103, title: "Najis dalam Islam", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1aiLeRqyboBox8cj-fe2PlxK76a8ziwDl/view" },
-  { id: 104, title: "Nama Malaikat", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1RjBplGS4pXlvYLXoj3PwAMPdJbwr1deb/view" },
-  { id: 105, title: "Ohana Worksheet Anak Muslim", category: "Edukasi Islam", link: "https://docs.google.com/spreadsheets/d/1Su5o-fovj27TGws9pizQm7G92sJMkbve/edit" },
-  { id: 106, title: "OLAHRAGA-1", category: "Profesi & Aktivitas", link: "https://drive.google.com/file/d/1LyROVr0PqX2gB3Pd09akT6wNBshjfjfS/view" },
-  { id: 107, title: "Pakaian Adat Indonesia", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1Xscvf_UjfUzwPzj0RvegtL21CrzF9WK1/view" },
-  { id: 108, title: "Perbuatan Terpuji", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1ePe06WnjrI9-IC1YfXPbna5TfiLe23qD/view" },
-  { id: 109, title: "Puasa", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1rAZX47-eoGRYM_u_UluVcSu7JtN4E4NX/view" },
-  { id: 110, title: "Rukun Iman dan Islam", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1HVvUOTxA1JDipQB0udZFzI4B6gcGrPSB/view" },
-  { id: 111, title: "Seri Alfabet", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1DolFHQ8KaBlGmDL39cxUijgFgdqo8Bk5/view" },
-  { id: 112, title: "Seri Benda di Sekitar Kita", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1dfmlCW8YM0w--AnmA4ZOPYSiwuY7tw57/view" },
-  { id: 113, title: "Seri Berhitung", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1aRpwcg-cIgF-9l7L3nLtnYayQQgLEto_/view" },
-  { id: 114, title: "Seri Buah_20260125_130227_0000", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1nPAjDT1EavHuMgHnUdC2pvMP_ZgV8WuE/view" },
-  { id: 115, title: "Seri Buah-buahan", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1_IkfBOaFNxtlOILNOR65dUYZPmZs6_rm/view" },
-  { id: 116, title: "Seri Buah", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1heoE0n1gNmjITd3oaLCwKSOsanbadSCi/view" },
-  { id: 117, title: "Seri Dinosaurus", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1yzGH6sulWghtpqgAdbxxsuk3GyoHvM5t/view" },
-  { id: 118, title: "Seri Hewan", category: "Hewan & Alam", link: "https://drive.google.com/file/d/1cUyx4XxOpX-UjObAHMsdDQt3TAW5Ej-l/view" },
-  { id: 119, title: "Seri Kendaraan", category: "Kendaraan & Transportasi", link: "https://drive.google.com/file/d/1qh6ASFXsyZrRq-2YSY8lJsdCoqEkRugv/view" },
-  { id: 120, title: "Seri Mengenal Anggota Tubuh", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1-U8tJ7Bja_hT0RlQ4hAqDBurDQi9QAl6/view" },
-  { id: 121, title: "SERI MENGENAL BUAH", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1dxdu422lZsAuO-DCnzL9ElTvSe8Iay17/view" },
-  { id: 122, title: "Seri Mengenal Tempat", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/18nxekA4FXLkT5qHRQca3Lw4VqXqvru7p/view" },
-  { id: 123, title: "Seri Mengenal Waktu", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1pS3KPfa1sLteg2ErSY_f8SoiYjCKdHDN/view" },
-  { id: 124, title: "Seri Mewarnai Buah_20260126_053416_0000", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1cn5CZ1aS3DBX6aE4GHHX__3K581pyomY/view" },
-  { id: 125, title: "Seri Mewarnai Burung", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1xZHSjJ8v40ReXwwQ--r38SDgkLaXALu-/view" },
-  { id: 126, title: "Seri Mewarnai Hewan C", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1I1dZjbt6WXE988F6IrHNNBQV9jsQkOxE/view" },
-  { id: 127, title: "Seri Mewarnai Hewan-1", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1tpIpk8ab79SD-inrxMcBMBwPBaw_AV4E/view" },
-  { id: 128, title: "Seri Mewarnai Hewan", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1VGvhChk7D02DY4GvQpsu1t8HeMTvOv_Q/view" },
-  { id: 129, title: "Seri Mewarnai", category: "Mewarnai & Kreativitas", link: "https://drive.google.com/file/d/1wvJFCnB5v3XkdqCWT3xmR1lI9DYQuQuF/view" },
-  { id: 130, title: "Seri Profesi New", category: "Profesi & Aktivitas", link: "https://drive.google.com/file/d/1GIDnBFWx1bI-xsRwCCNqXdCP2Tq6o9QK/view" },
-  { id: 131, title: "Seri Profesi", category: "Profesi & Aktivitas", link: "https://drive.google.com/file/d/1mrwbcSLtOeT6hXy6421BOIBfQ8IWtQBK/view" },
-  { id: 132, title: "Seri Sayur-sayuran", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1tw3Ip6kgeiNDuEGTDm22WeqU4Pl4ytL_/view" },
-  { id: 133, title: "Seri Sayuran", category: "Buah, Sayur & Makanan", link: "https://drive.google.com/file/d/1rugcP4zbln8jEtVxo1BAVHAnW7g1jtj2/view" },
-  { id: 134, title: "Sholat dan Wudhu", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1vodkt27srdqhnhFbKMUITCaRvxXEV7U2/view" },
-  { id: 135, title: "Sifat-sifat Allah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1t6npSQqhdGTtzHgRrkULMZWOpwYmDM2J/view" },
-  { id: 136, title: "Surat-surat Pendek 1", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1q6bplODwb3jxpBmV1Z0eDj3n9ahb8Qnq/view" },
-  { id: 137, title: "Surat-surat Pendek", category: "Edukasi Islam", link: "https://drive.google.com/file/d/17wiVTkjacp2zrAOLrRHLjn7d3s4tC4Au/view" },
-  { id: 138, title: "Surga Neraka", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1hhmXyJFwu2uhGR0yFo2pZHJ7Rxb02PEB/view" },
-  { id: 139, title: "TATA SURYA", category: "Pengetahuan Umum", link: "https://drive.google.com/file/d/1ZAzNcBitD9R0a1ZqoGnEwqNrmjiwPSEn/view" },
-  { id: 140, title: "Tips Mendidik Anak Sholeh & Sholehah", category: "Edukasi Islam", link: "https://drive.google.com/file/d/1ja2nAGoDAv6ji4RPdeHsOdGTBqtncr3G/view" },
-  { id: 141, title: "Traking Line", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1m9M0jr_tJ0ZkI-7kgdYIEpe8xEOlCO6N/view" },
-  { id: 142, title: "Tranportasi", category: "Kendaraan & Transportasi", link: "https://drive.google.com/file/d/1DlYE48YZixfzSngnZJD51Hwcnw60HrBx/view" },
-  { id: 143, title: "Alphabet flashcards for kids", category: "Huruf, Angka & Logika", link: "https://drive.google.com/file/d/1p7t5TFHpZ-pFqYDCf2PpOKbKWFz6Io5b/view" },
-  { id: 144, title: "Worksheet Mewarnai Bunga", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1nWO6rHZm1zRHJMN5FnmVV8-c3zQLyhF6/edit" },
-  { id: 145, title: "Worksheet Mewarnai Hewan Laut", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1nYGS44uOcoar5taThZ1-u7Nz8SMD12Ja/edit" },
-  { id: 146, title: "Worksheet Mewarnai Hewan", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1NItfBVfa-0z3up8m1cnSyrQ1-FGG111p/edit" },
-  { id: 147, title: "Worksheet Mewarnai Planet", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1P8jryu82rs9mO_143XVaHsAwXiUWduSP/edit" },
-  { id: 148, title: "Worksheet Mewarnai Profesi", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1d6gN4wseI8Ky5CnBM7oVi2p3vIQPn3w2/edit" },
-  { id: 149, title: "Worksheet Mewarnai Sayuran", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1CcGl_1O0dY5jANNAl6DQc3uqj-xlont9/edit" },
-  { id: 150, title: "Worksheet Mewarnai Transportasi", category: "Mewarnai & Kreativitas", link: "https://docs.google.com/spreadsheets/d/1BfDgxcc6Vw3c5Kn46P8lifBeBiTbPohd/edit" }
-];
-    let linksMap = loadLinks();
-    let activeCategory = "Semua";
-    let searchQuery = "";
-    let viewMode = "grid";
-    let editingId = null;
-    let ioMode = "export";
-
-    const categoryBar = document.getElementById("categoryBar");
+    const catalogGrid = document.getElementById("catalogGrid");
+    const categoryList = document.getElementById("categoryList");
     const searchInput = document.getElementById("searchInput");
-    const catalogContainer = document.getElementById("catalogContainer");
-    const emptyState = document.getElementById("emptyState");
-    const countInfo = document.getElementById("countInfo");
-    const linkedInfo = document.getElementById("linkedInfo");
-    const gridViewBtn = document.getElementById("gridViewBtn");
-    const listViewBtn = document.getElementById("listViewBtn");
+    const statsText = document.getElementById("statsText");
+    document.getElementById("yearText").textContent = new Date().getFullYear();
 
-    const editModal = document.getElementById("editModal");
-    const modalTitle = document.getElementById("modalTitle");
-    const modalSubtitle = document.getElementById("modalSubtitle");
-    const linkInput = document.getElementById("linkInput");
-    const saveLinkBtn = document.getElementById("saveLinkBtn");
-    const cancelEditBtn = document.getElementById("cancelEditBtn");
-    const clearSingleLinkBtn = document.getElementById("clearSingleLinkBtn");
-
-    const ioModal = document.getElementById("ioModal");
-    const ioTitle = document.getElementById("ioTitle");
-    const ioDesc = document.getElementById("ioDesc");
-    const ioTextarea = document.getElementById("ioTextarea");
-    const closeIoBtn = document.getElementById("closeIoBtn");
-    const copyIoBtn = document.getElementById("copyIoBtn");
-    const applyIoBtn = document.getElementById("applyIoBtn");
-
-    const exportBtn = document.getElementById("exportBtn");
-    const importBtn = document.getElementById("importBtn");
-    const resetBtn = document.getElementById("resetBtn");
-    const toastEl = document.getElementById("toast");
-
-    function showToast(msg) {
-      toastEl.textContent = msg;
-      toastEl.classList.add("show");
-      clearTimeout(showToast._timer);
-      showToast._timer = setTimeout(() => {
-        toastEl.classList.remove("show");
-      }, 2400);
-    }
-
-    function loadLinks() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        return raw ? JSON.parse(raw) : {};
-      } catch {
-        return {};
-      }
-    }
-
-    function saveLinks() {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(linksMap));
-    }
-
-    function formatSeriCode(id) {
-      return "SERI #" + String(id).padStart(3, "0");
-    }
+    const categories = ["Semua", ...Array.from(new Set(SERIES_DATA.map((item) => item.category)))];
+    let activeCategory = "Semua";
 
     function renderCategories() {
-      categoryBar.innerHTML = "";
-      CATEGORIES.forEach((cat) => {
+      categoryList.innerHTML = "";
+      categories.forEach((cat) => {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "cat-btn" + (cat === activeCategory ? " active" : "");
@@ -884,248 +477,81 @@
           renderCategories();
           renderCatalog();
         });
-        categoryBar.appendChild(btn);
+        categoryList.appendChild(btn);
       });
     }
 
-    function getFilteredItems() {
-      const q = searchQuery.trim().toLowerCase();
-      return SERIES_DATA.filter((item) => {
-        const matchCat = activeCategory === "Semua" || item.category === activeCategory;
-        if (!matchCat) return false;
-        if (!q) return true;
-        const codeStr = String(item.id);
-        const paddedStr = String(item.id).padStart(3, "0");
-        return (
-          item.title.toLowerCase().includes(q) ||
-          item.category.toLowerCase().includes(q) ||
-          codeStr.includes(q) ||
-          paddedStr.includes(q)
-        );
-      });
+    function escapeHtml(text) {
+      const div = document.createElement("div");
+      div.textContent = text;
+      return div.innerHTML;
     }
 
     function renderCatalog() {
-      const filtered = getFilteredItems();
-      const totalLinked = Object.values(linksMap).filter((u) => typeof u === "string" && u.trim() !== "").length;
+      const keyword = searchInput.value.trim().toLowerCase();
 
-      countInfo.textContent = `Menampilkan ${filtered.length} dari ${SERIES_DATA.length} seri`;
-      linkedInfo.textContent = `${totalLinked} / ${SERIES_DATA.length} link terpasang`;
+      const filtered = SERIES_DATA.filter((item) => {
+        const matchCat = activeCategory === "Semua" || item.category === activeCategory;
+        const matchSearch =
+          !keyword ||
+          item.title.toLowerCase().includes(keyword) ||
+          item.category.toLowerCase().includes(keyword) ||
+          String(item.id) === keyword;
+        return matchCat && matchSearch;
+      });
 
-      catalogContainer.className = viewMode;
-      catalogContainer.innerHTML = "";
+      statsText.textContent = `Menampilkan ${filtered.length} dari ${SERIES_DATA.length} seri`;
 
       if (filtered.length === 0) {
-        emptyState.style.display = "block";
-        return;
-      }
-      emptyState.style.display = "none";
-
-      filtered.forEach((item) => {
-        const url = (linksMap[item.id] || "").trim();
-        const hasLink = Boolean(url);
-
-        const card = document.createElement("article");
-        card.className = "card";
-
-        const infoDiv = document.createElement("div");
-        infoDiv.innerHTML = `
-          <div class="card-top">
-            <span class="seri-no">${formatSeriCode(item.id)}</span>
-            <span class="cat-tag">${escapeHtml(item.category)}</span>
-          </div>
-          <div class="card-title">${escapeHtml(item.title)}</div>
-          <div class="link-status ${hasLink ? "has-link" : ""}">
-            ${hasLink ? escapeHtml(url) : "Link belum diatur"}
+        catalogGrid.innerHTML = `
+          <div class="empty">
+            <p><strong>Seri tidak ditemukan.</strong> Coba kata kunci lain atau pilih kategori <em>Semua</em>.</p>
           </div>
         `;
+        return;
+      }
 
-        const footerDiv = document.createElement("div");
-        footerDiv.className = "card-footer";
+      catalogGrid.innerHTML = filtered
+        .map((item) => {
+          const safeTitle = escapeHtml(item.title);
+          const safeCat = escapeHtml(item.category);
+          const safeLink = escapeHtml(item.link);
+          return `
+            <article class="card">
+              <div>
+                <div class="card-top">
+                  <span class="seri-no">Seri #${item.id}</span>
+                  <span class="cat-tag">${safeCat}</span>
+                </div>
+                <h2 class="card-title">${safeTitle}</h2>
+              </div>
+              <div class="card-actions">
+                <a class="btn-open" href="${safeLink}" target="_blank" rel="noopener noreferrer">Buka</a>
+                <button type="button" class="btn-copy" data-link="${safeLink}">Salin</button>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
 
-        const openLink = document.createElement("a");
-        openLink.className = "btn btn-success" + (hasLink ? "" : " btn-disabled");
-        openLink.textContent = "Buka";
-        if (hasLink) {
-          openLink.href = url;
-          openLink.target = "_blank";
-          openLink.rel = "noopener noreferrer";
-        } else {
-          openLink.setAttribute("aria-disabled", "true");
-        }
-
-        const editBtn = document.createElement("button");
-        editBtn.type = "button";
-        editBtn.textContent = "Edit Link";
-        editBtn.addEventListener("click", () => openEditModal(item));
-
-        footerDiv.appendChild(openLink);
-        footerDiv.appendChild(editBtn);
-
-        card.appendChild(infoDiv);
-        card.appendChild(footerDiv);
-        catalogContainer.appendChild(card);
+      document.querySelectorAll(".btn-copy").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const url = btn.getAttribute("data-link") || "";
+          try {
+            await navigator.clipboard.writeText(url);
+            const oldText = btn.textContent;
+            btn.textContent = "Tersalin";
+            setTimeout(() => {
+              btn.textContent = oldText;
+            }, 1400);
+          } catch (_) {
+            prompt("Salin tautan berikut:", url);
+          }
+        });
       });
     }
 
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
-    function openEditModal(item) {
-      editingId = item.id;
-      modalTitle.textContent = `Edit Link — ${formatSeriCode(item.id)}`;
-      modalSubtitle.textContent = item.title;
-      linkInput.value = linksMap[item.id] || "";
-      editModal.classList.add("open");
-      editModal.setAttribute("aria-hidden", "false");
-      setTimeout(() => linkInput.focus(), 50);
-    }
-
-    function closeEditModal() {
-      editingId = null;
-      editModal.classList.remove("open");
-      editModal.setAttribute("aria-hidden", "true");
-    }
-
-    saveLinkBtn.addEventListener("click", () => {
-      if (editingId === null) return;
-      const val = linkInput.value.trim();
-      if (val && !/^https?:\/\//i.test(val)) {
-        showToast("Masukkan link diawali http:// atau https://");
-        return;
-      }
-      if (val) {
-        linksMap[editingId] = val;
-      } else {
-        delete linksMap[editingId];
-      }
-      saveLinks();
-      renderCatalog();
-      closeEditModal();
-      showToast("Link berhasil disimpan");
-    });
-
-    clearSingleLinkBtn.addEventListener("click", () => {
-      linkInput.value = "";
-      if (editingId !== null) {
-        delete linksMap[editingId];
-        saveLinks();
-        renderCatalog();
-        closeEditModal();
-        showToast("Link seri dihapus");
-      }
-    });
-
-    cancelEditBtn.addEventListener("click", closeEditModal);
-    editModal.addEventListener("click", (e) => {
-      if (e.target === editModal) closeEditModal();
-    });
-
-    function openIoModal(mode) {
-      ioMode = mode;
-      ioModal.classList.add("open");
-      ioModal.setAttribute("aria-hidden", "false");
-
-      if (mode === "export") {
-        ioTitle.textContent = "Export Link (JSON)";
-        ioDesc.textContent = "Salin teks di bawah ini untuk menyimpan cadangan semua link yang sudah kamu isi.";
-        ioTextarea.readOnly = true;
-        ioTextarea.value = JSON.stringify(linksMap, null, 2);
-        copyIoBtn.style.display = "inline-flex";
-        applyIoBtn.style.display = "none";
-      } else {
-        ioTitle.textContent = "Import Link (JSON)";
-        ioDesc.textContent = "Tempelkan data JSON hasil export sebelumnya lalu klik Terapkan JSON.";
-        ioTextarea.readOnly = false;
-        ioTextarea.value = "";
-        copyIoBtn.style.display = "none";
-        applyIoBtn.style.display = "inline-flex";
-      }
-    }
-
-    function closeIoModal() {
-      ioModal.classList.remove("open");
-      ioModal.setAttribute("aria-hidden", "true");
-    }
-
-    exportBtn.addEventListener("click", () => openIoModal("export"));
-    importBtn.addEventListener("click", () => openIoModal("import"));
-    closeIoBtn.addEventListener("click", closeIoModal);
-    ioModal.addEventListener("click", (e) => {
-      if (e.target === ioModal) closeIoModal();
-    });
-
-    copyIoBtn.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(ioTextarea.value);
-        showToast("JSON berhasil disalin");
-      } catch {
-        ioTextarea.select();
-        document.execCommand("copy");
-        showToast("JSON berhasil disalin");
-      }
-    });
-
-    applyIoBtn.addEventListener("click", () => {
-      try {
-        const parsed = JSON.parse(ioTextarea.value);
-        if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
-          showToast("Format JSON tidak valid");
-          return;
-        }
-        const cleaned = {};
-        for (const [k, v] of Object.entries(parsed)) {
-          if (typeof v === "string" && v.trim() !== "") {
-            cleaned[k] = v.trim();
-          }
-        }
-        linksMap = cleaned;
-        saveLinks();
-        renderCatalog();
-        closeIoModal();
-        showToast("Data link berhasil di-import");
-      } catch {
-        showToast("Gagal membaca JSON, cek kembali formatnya");
-      }
-    });
-
-    resetBtn.addEventListener("click", () => {
-      const hasAny = Object.keys(linksMap).length > 0;
-      if (!hasAny) {
-        showToast("Belum ada link yang tersimpan");
-        return;
-      }
-      if (confirm("Hapus semua link yang sudah tersimpan di browser ini?")) {
-        linksMap = {};
-        saveLinks();
-        renderCatalog();
-        showToast("Semua link berhasil di-reset");
-      }
-    });
-
-    searchInput.addEventListener("input", (e) => {
-      searchQuery = e.target.value;
-      renderCatalog();
-    });
-
-    gridViewBtn.addEventListener("click", () => {
-      viewMode = "grid";
-      gridViewBtn.classList.add("active");
-      listViewBtn.classList.remove("active");
-      renderCatalog();
-    });
-
-    listViewBtn.addEventListener("click", () => {
-      viewMode = "list";
-      listViewBtn.classList.add("active");
-      gridViewBtn.classList.remove("active");
-      renderCatalog();
-    });
+    searchInput.addEventListener("input", renderCatalog);
 
     renderCategories();
     renderCatalog();
